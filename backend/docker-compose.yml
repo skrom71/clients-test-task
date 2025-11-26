@@ -1,0 +1,16 @@
+services:
+  postgres:
+    container_name: clients-test-app-postgres
+    image: postgres:15.2
+    restart: always
+    environment:
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_DB=${POSTGRES_DB}
+    ports:
+      - '5436:5432'
+    volumes:
+      - clients-test-app_pgdata:/var/lib/postgresql/data
+
+volumes:
+  clients-test-app_pgdata:
