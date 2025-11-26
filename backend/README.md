@@ -33,6 +33,12 @@ docker compose up -d
 prisma db push && prisma generate
 ```
 
+## Add placeholder data
+
+```bash
+npx ts-node prisma/seed.ts
+```
+
 ## Run
 
 ```bash
