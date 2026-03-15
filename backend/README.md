@@ -30,7 +30,7 @@ docker compose up -d
 ## Prisma db push and generate
 
 ```bash
-prisma db push && prisma generate
+npx prisma db push && npx prisma generate
 ```
 
 ## Add placeholder data
